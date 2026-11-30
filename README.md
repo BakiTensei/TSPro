@@ -1,68 +1,77 @@
 <div align="center">
 
-# TSPRO
+# TSPro
 
-**AUDIO SEPARATION · LYRICS · MUSIC WORKFLOW**
+**LOCAL VIDEO & AUDIO TRANSCRIPTION**
 
+**TRANSCRIPTION · SUBTITLES · TRANSLATION · LOCAL DUBBING**
 
-**IN DEVELOPMENT · PRIVATE SHOWCASE**
+*Private product showcase · Windows desktop application*
 
-*Private product showcase / Presentación privada del producto*
-
-[English](#english) · [Español](#español)
+[Español](#español) · [English](#english)
 
 </div>
 
 ---
 
-## English
-
-TSPro is a local desktop audio application project for Windows, focused on stem separation, music playback and lyric transcription in a project-based workspace.
-
-### Product focus
-
-| Area | Scope |
-| --- | --- |
-| Stem separation | Isolate musical components for individual listening and editing |
-| Playback | Work with separated tracks in a player |
-| Lyrics | Transcription and synchronized lyric workflows |
-| Projects | Organize audio work in editable sessions |
-
-The table describes the intended core scope. The current build has not been independently tested for this showcase. Local mastering and voice processing are future development concepts, not current feature claims.
-
-### Showcase
-
-Reviewed screenshots and demonstrations will be added when available. Audio examples should be original, authorized or otherwise suitable for sharing.
-
-### Development status
-
-In development. No downloadable builds or performance benchmarks are included.
-
----
-
 ## Español
 
-TSPro es un proyecto de aplicación de audio local para Windows centrado en la separación de stems, la reproducción musical y la transcripción de letras dentro de un espacio de trabajo por proyectos.
+TSPro es una aplicación de escritorio para Windows orientada a la transcripción local de vídeos y audios, la creación de subtítulos sincronizados, la traducción y el doblaje local. Reúne la gestión de archivos multimedia y proyectos en un espacio de trabajo unificado.
 
-### Áreas de desarrollo
+### Funciones
 
-| Área | Alcance |
+| Módulo | Descripción |
 | --- | --- |
-| Separación de stems | Aislar componentes musicales para su escucha y edición individual |
-| Reproducción | Trabajar con las pistas separadas desde un reproductor |
-| Letras | Transcripción y flujos de sincronización de letras |
-| Proyectos | Organizar el trabajo de audio en sesiones editables |
+| Transcripción local | Procesamiento de audio y vídeo con modelos Whisper y opciones de aceleración GPU. |
+| Subtítulos | Generación de texto y archivos SRT, con marcas temporales por palabra. |
+| Traducción y doblaje | Flujos de traducción de texto y doblaje local desde los proyectos. |
+| Descargas web | Análisis de enlaces y selección de formatos e idiomas disponibles para contenido cuyo uso esté autorizado. |
+| Proyectos | Biblioteca de transcripciones y descargas con búsqueda y filtros. |
+| Configuración avanzada | Selección de modelo, idioma, dispositivo, precisión numérica, beam size, VAD, vocabulario y prompt inicial. |
 
-Estas áreas describen el alcance principal previsto. La versión actual no se ha probado de forma independiente para esta presentación. La masterización local y el procesamiento de voz son conceptos de desarrollo futuro, no funciones actuales verificadas.
+### Interfaz
 
-### Demostración y estado
+La versión mostrada dispone de cuatro secciones principales: **Inicio**, **Transcripción**, **Descargas web** y **Proyectos**, además de ajustes y acceso a exportaciones.
 
-En desarrollo. Las capturas y vídeos se incorporarán después de revisarlos. Las muestras de audio deberán ser originales o contar con autorización de uso. No se incluyen versiones descargables.
+Formatos visibles en la interfaz de importación: MP4, MKV, MOV, AVI, WEBM, MP3, WAV, M4A y FLAC.
+
+### Demostración
+
+Las cinco vistas de referencia corresponden a Inicio, Transcripción, Descargas web, Proyectos y Ajustes de transcripción. Las capturas se incorporarán una vez preparadas sus copias anonimizadas.
 
 ---
 
-## Private access / Acceso privado
+## English
 
-This repository contains presentation material only. Source code, executables, original project files, credentials and personal information are not included. No redistribution rights or software license are granted by access to this showcase.
+TSPro is a Windows desktop application focused on local video and audio transcription, synchronized subtitles, translation and local dubbing. It combines media processing and project organization in a unified workspace.
 
-Este repositorio contiene únicamente material de presentación. No incluye código fuente, ejecutables, archivos originales, credenciales ni información personal. El acceso no concede una licencia de software ni autorización de redistribución.
+### Features
+
+| Module | Description |
+| --- | --- |
+| Local transcription | Audio and video processing with Whisper models and GPU acceleration options. |
+| Subtitles | Text and SRT output with word-level timestamps. |
+| Translation and dubbing | Text translation and local dubbing workflows within projects. |
+| Web downloads | Link analysis and selection of available media formats and languages for authorized content. |
+| Projects | Searchable, filterable library of transcriptions and downloads. |
+| Advanced settings | Model, language, device, numerical precision, beam size, VAD, vocabulary and initial prompt controls. |
+
+### Interface
+
+The application interface includes Home, Transcription, Web Downloads, Projects, Settings and access to exports.
+
+Visible import formats: MP4, MKV, MOV, AVI, WEBM, MP3, WAV, M4A and FLAC.
+
+---
+
+## Estado / Status
+
+Private development showcase. Descriptions are based on the supplied application screenshots; end-to-end processing, compatibility and performance have not been independently benchmarked. No downloadable builds are provided.
+
+Presentación privada en desarrollo. La descripción se basa en las capturas reales de la aplicación; no se han verificado de forma independiente el funcionamiento completo, la compatibilidad ni el rendimiento.
+
+## Acceso privado / Private access
+
+Documentation and reviewed presentation media only. No source code, installers, original project files, credentials or personal information are included. Access does not grant redistribution rights or a software license.
+
+Únicamente documentación y material de presentación revisado. No se incluye código fuente, instaladores, archivos originales, credenciales ni información personal. El acceso no concede derechos de redistribución ni una licencia de software.
